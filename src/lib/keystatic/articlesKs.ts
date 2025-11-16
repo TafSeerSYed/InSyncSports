@@ -27,9 +27,13 @@ export const articlesKs = collection({
       name: { label: "Title", validation: { length: { max: 60 } } },
     }),
     cover: fields.image({
-      label: "Cover",
+      label: "Cover Image",
       directory: "src/assets/images/articles",
       publicPath: "@assets/images/articles/",
+    }),
+    coverUrl: fields.url({
+      label: "Cover Image URL (optional)",
+      description: "URL to cover image if not uploading a file",
     }),
     category: fields.relationship({
       label: "Category",

@@ -1,11 +1,11 @@
-# Astro News 📰
+# InSync Sports 📰
 
-A news website built with Astro, designed to provide a modern and responsive news reading experience.
+A sports news website built with Astro, designed to provide a modern and responsive sports news reading experience.
 
-> **ℹ️ Info**  
-> Astro news is my first open-source project, so there may be some bugs or issues. I’ll address them as quickly as possible.
+> **ℹ️ Info**
+> InSync Sports is my first open-source project, so there may be some bugs or issues. I’ll address them as quickly as possible.
 
-![Astro News](./src/assets/images/screenshot-astronews.png "Astro News")
+![InSync Sports](./src/assets/images/screenshot-astronews.png "InSync Sports")
 
 ![performances](./src/assets/images/Performances.png "Performances")
 

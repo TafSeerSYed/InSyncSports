@@ -1,0 +1,10 @@
+{
+  "siteTitle": "InSync Sports",
+  "siteDescription": "InSync Sports: Your ultimate source for the latest sports news in Pakistan. Get breaking news, live scores, and expert analysis on cricket, football, hockey, OCR, and local sports.",
+  "siteUrl": "https://insync-sports.vercel.app",
+  "githubUrl": "https://github.com/Mrahmani71/astro-news",
+  "twitterHandle": "insyncsports",
+  "postsPerPage": 10,
+  "showRelatedPosts": true,
+  "enableComments": false
+}

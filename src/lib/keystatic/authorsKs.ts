@@ -9,10 +9,10 @@ export const authorsKs = collection({
   schema: {
     name: fields.slug({ name: { label: "Name" } }),
     job: fields.text({ label: "Job" }),
-    avatar: fields.image({
-      label: "Avatar",
-      directory: "src/assets/images/authors",
-      publicPath: "@assets/images/authors",
+    avatar: fields.url({
+      label: "Avatar URL (Supabase)",
+      description: "Enter the full URL to the avatar image from Supabase author-avatars bucket",
+      validation: { isRequired: true },
     }),
     bio: fields.text({ label: "Bio" }),
     social: fields.array(

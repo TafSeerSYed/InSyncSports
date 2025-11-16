@@ -1,4 +1,4 @@
-import { articlesKs, authorsKs, categoriesKs } from "@/lib/keystatic";
+import { articlesKs, authorsKs, categoriesKs, pagesKs, settingsKs } from "@/lib/keystatic";
 import { config } from "@keystatic/core";
 
 export default config({
@@ -7,13 +7,17 @@ export default config({
   },
   ui: {
     brand: {
-      name: "Astro News",
+      name: "InSync Sports",
     },
-    navigation: ["---", "articles", "---", "authors", "categories"],
+    navigation: ["settings", "---", "articles", "---", "authors", "categories", "pages"],
   },
   collections: {
     articles: articlesKs,
     authors: authorsKs,
     categories: categoriesKs,
+    pages: pagesKs,
+  },
+  singletons: {
+    settings: settingsKs,
   },
 });

@@ -7,6 +7,7 @@ export const articleSchema = (image: ImageFunction) =>
     isMainHeadline: z.boolean().default(false),
     isSubHeadline: z.boolean().default(false),
     cover: image(),
+    coverUrl: z.string().url().optional(),
     covert_alt: z.string().optional(),
     title: z.string().max(60, "Too long, max 60 characters"),
     description: z.string().max(160, "Too long, max 160 characters"),
